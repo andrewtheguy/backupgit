@@ -23,12 +23,6 @@ That runs the latest `main`. To run a specific release, add its tag to the URL:
 uvx --from git+https://github.com/andrewtheguy/backupgit@<version> backupgit <owner> <dest>
 ```
 
-Or use the released wheel from the package index:
-
-```sh
-uvx --index https://andrewtheguy.github.io/backupgit/simple/ backupgit@<version> <owner> <dest>
-```
-
 Replace `<version>` with a tag from the
 [releases page](https://github.com/andrewtheguy/backupgit/releases).
 
